@@ -1,4 +1,4 @@
-import {View, SafeAreaView,StatusBar, StyleSheet, Image, Text, FlatList} from 'react-native';
+import {ScrollView, SafeAreaView,StatusBar, StyleSheet, Image, Text, FlatList} from 'react-native';
 import {list} from './data'
 import {ProductItem} from './components/product-item';
 import {Product} from './types/Product';
@@ -12,7 +12,7 @@ function App (){
     style = {styles.hero}
     />
 
-    <View style = {styles.area}>
+    <ScrollView style = {styles.area}>
     <Text style = {styles.h1}>Produtos</Text>
     <FlatList 
     data = {list}
@@ -21,7 +21,7 @@ function App (){
     keyExtractor = {item => item.id.toString()}
     
     />
-    </View>
+    </ScrollView>
 
     </SafeAreaView>
   );
